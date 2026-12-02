@@ -1,0 +1,22 @@
+[project]
+name = "chirun-lti"
+description = "Chirun LTI tool provider"
+version = "2.0.0"
+requires-python = ">=3.14"
+dependencies = [
+    "channels>=4.3.2",
+    "channels-redis>=4.3.0",
+    "daphne>=4.2.3",
+    "django>=6.1.4",
+    "django-multiupload>=0.6.1",
+    "huey>=3.5.4",
+    "pylti1p3next @ git+https://github.com/christianp/pylti1p3next@numbas#egg=pylti1p3",
+    "pyyaml>=6.0.4",
+]
+
+[tool.uv.sources]
+pylti1p3next = { git = "https://github.com/christianp/pylti1p3next", rev = "numbas" }
+
+[tool.setuptools.packages.find]
+where = []
+include = []
